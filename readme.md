@@ -1,4 +1,4 @@
-\# PSG9080 Python Driver
+# PSG9080 Python Driver
 
 
 
@@ -6,7 +6,7 @@ A complete Python driver for the \*\*Hantek/FeelTech PSG9080\*\* function genera
 
 
 
-\## Features
+## Features
 
 
 
@@ -16,41 +16,40 @@ A complete Python driver for the \*\*Hantek/FeelTech PSG9080\*\* function genera
 
 
 
-&nbsp; \* Channel output control
+* Channel output control
 
-&nbsp; \* Waveform, frequency, amplitude, duty, offset, phase
+* Waveform, frequency, amplitude, duty, offset, phase
 
-&nbsp; \* Modulation (AM, FM, PM, FSK, etc.)
+* Modulation (AM, FM, PM, FSK, etc.)
 
-&nbsp; \* Sweep, VCO, burst, sync, memory slots
+* Sweep, VCO, burst, sync, memory slots
 
-&nbsp; \* Pulse width/period, polarity, trigger
+* Pulse width/period, polarity, trigger
 
-&nbsp; \* Measurement and counter access
+* Measurement and counter access
 
-\* Helper functions for:
-
-
-
-&nbsp; \* Frequency unit conversions
-
-&nbsp; \* Safe channel selection
-
-&nbsp; \* Robust handling of `:ok` firmware ACKs
-
-\* Context manager support (`with PSG9080(opts) as psg: ...`).
-
-\* High-level \*\*`configure\_basic()`\*\* convenience method.
+* Helper functions for:
 
 
 
-\## Requirements
+* Frequency unit conversions
+
+* Safe channel selection
+* Robust handling of `:ok` firmware ACKs
+
+* Context manager support (`with PSG9080(opts) as psg: ...`).
+
+* High-level \*\*`configure\_basic()`\*\* convenience method.
 
 
 
-\* Python 3.8+
+## Requirements
 
-\* \[pyserial](https://pypi.org/project/pyserial/)
+
+
+* Python 3.8+
+  
+* \[pyserial](https://pypi.org/project/pyserial/)
 
 
 
@@ -80,11 +79,11 @@ pip uninstall -y pyserial \&\& pip install -U pyserial
 
 
 
-\## Usage
+## Usage
 
 
 
-\### Basic Example
+### Basic Example
 
 
 
@@ -138,7 +137,7 @@ with PSG9080(opts) as psg:
 
 
 
-\### Direct Command Use
+### Direct Command Use
 
 
 
@@ -170,7 +169,7 @@ print("Measured frequency:", freq)
 
 
 
-\## API Highlights
+## API Highlights
 
 
 
@@ -202,7 +201,7 @@ See the source for the full list of supported commands.
 
 
 
-\## License
+## License
 
 
 
